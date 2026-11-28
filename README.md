@@ -1,22 +1,25 @@
 # AI Resume Analyser
 
-[1-2 sentences: what it does and why you made it, in your own words]
+
+A Streamlit app that analyses a resume and scores it on based on structure,
+skills, and impact.
+
 ![Upload page](images/login_page.png)
 ![Analysis result](images/analyse_resume.png)
 
 ## What it does
-- [your own list]
+- Extracts text from PDF and DOCX resumes
+- Checks common resume sections such as education, experience, skills, and projects
+- Highlights relevant technical and soft skills
+- Scores the resume based on clarity, structure, keywords, and measurable achievements
+- Gives simple suggestions to improve weak areas
 
-## How it works
-[Explain the steps in your words: extract text → find skills and sections → score → compare with job description. Say which parts are rules and which use ML.]
-
-## Problems I ran into
-- [e.g. Windows blocked lxml and the app crashed, how you worked around it]
-- [e.g. pandas import error, how you fixed it]
-- [e.g. git push rejected, how you merged]
 
 ## What I learned
-- [e.g. how TF-IDF and cosine similarity work]
+- How TF-IDF and cosine similarity can be used to compare resume content with job-related keywords
+- How to extract and clean text from PDF and DOCX files in Python
+- How to build an interactive interface using Streamlit
+- How small wording changes, such as adding numbers to achievements, can make a resume stronger
 
 ## Run it
     python -m venv venv
@@ -25,4 +28,7 @@
     streamlit run app.py
 
 ## Next
-- [what you plan to add]
+- Add job-description matching
+- Support more file formats
+- Export the analysis as a downloadable report
+- Improve suggestions based on the candidate’s target role
