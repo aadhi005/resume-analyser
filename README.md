@@ -1,24 +1,26 @@
 # AI Resume Analyser
 
-A Streamlit app that analyses a resume (PDF/DOCX/TXT) and scores it on structure,
-skills, and impact, with optional job description matching.
+[1-2 sentences: what it does and why you made it, in your own words]
 
-## Features
-- Text extraction from PDF and DOCX
-- Contact, section, and skill detection
-- Rule-based scoring out of 100 with a breakdown
-- Job description matching (TF-IDF cosine similarity)
-- Missing-skill gap analysis and suggestions
-- Optional semantic matching (sentence-transformers)
-- Optional AI feedback (needs ANTHROPIC_API_KEY)
+## What it does
+- [your own list]
 
-## Run locally
+## How it works
+[Explain the steps in your words: extract text → find skills and sections → score → compare with job description. Say which parts are rules and which use ML.]
+
+## Problems I ran into
+- [e.g. Windows blocked lxml and the app crashed, how you worked around it]
+- [e.g. pandas import error, how you fixed it]
+- [e.g. git push rejected, how you merged]
+
+## What I learned
+- [e.g. how TF-IDF and cosine similarity work]
+
+## Run it
     python -m venv venv
     venv\Scripts\activate
     pip install -r requirements.txt
     streamlit run app.py
 
-## Roadmap
-- Free LLM option for AI feedback
-- OCR for scanned PDFs
-- Analysis history
+## Next
+- [what you plan to add]
