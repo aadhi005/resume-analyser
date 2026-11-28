@@ -1,8 +1,6 @@
 import io
 import re
 
-import pdfplumber
-from docx import Document
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -37,9 +35,18 @@ ACTION_VERBS = [
 def extract_text(file_bytes: bytes, filename: str) -> str:
     name = filename.lower()
     if name.endswith(".pdf"):
+        import pdfplumber
+
         with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
             return "\n".join((page.extract_text() or "") for page in pdf.pages)
     if name.endswith(".docx"):
+        try:
+            from docx import Document
+        except Exception as e:
+            raise RuntimeError(
+                "Word (.docx) support is unavailable on this PC "
+                f"({type(e).__name__}: {e}). Upload a PDF or TXT instead."
+            )
         doc = Document(io.BytesIO(file_bytes))
         return "\n".join(p.text for p in doc.paragraphs)
     return file_bytes.decode("utf-8", errors="ignore")
