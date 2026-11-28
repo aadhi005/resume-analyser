@@ -1,6 +1,8 @@
 # AI Resume Analyser
 
 [1-2 sentences: what it does and why you made it, in your own words]
+![Upload page](images/login_page.png)
+![Analysis result](images/analyse_resume.png)
 
 ## What it does
 - [your own list]
