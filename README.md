@@ -2,6 +2,7 @@
 
 A Streamlit app that analyses a resume (PDF/DOCX/TXT) and scores it on structure,
 skills, and impact, with optional job description matching.
+- Optional AI feedback (needs ANTHROPIC_API_KEY) and semantic matching (sentence-transformers)
 
 ## Features
 - Text extraction from PDF and DOCX
